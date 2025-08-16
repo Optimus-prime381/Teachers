@@ -1,0 +1,118 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f3f2f7;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  .container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  h1 {
+    text-align: center;
+    color: #5e35b1;
+    margin-bottom: 30px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+  }
+  
+  input[type="text"],
+  input[type="number"],
+  input[type="month"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #fff;
+  }
+  
+  button {
+    display: block;
+    width: 100%;
+    background-color: #7e57c2;
+    color: white;
+    padding: 14px;
+    margin-top: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #673ab7;
+  }
+  
+  .download-btn {
+    background-color: #9575cd;
+  }
+  
+  .download-btn:hover {
+    background-color: #7e57c2;
+  }
+  
+  .clear-btn {
+    background-color: #ef5350;
+  }
+  
+  .clear-btn:hover {
+    background-color: #d32f2f;
+  }
+  
+  .calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    margin-top: 10px;
+  }
+  
+  .calendar button {
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #eee;
+    transition: all 0.3s ease;
+  }
+  
+  .calendar button.selected {
+    background-color: #7e57c2;
+    color: white;
+    font-weight: bold;
+    box-shadow: 0 0 5px rgba(126, 87, 194, 0.6);
+  }
+  
+  #selected-dates {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #5e35b1;
+  }
+  
+  #topic-entries .form-group {
+    margin-bottom: 15px;
+  }
+  
+  .summary {
+    margin-top: 30px;
+    font-size: 16px;
+    color: #333;
+  }
+  
+  
